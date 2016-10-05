@@ -7,7 +7,7 @@
 
 # Connections
 ## Related Feed
-![Related Feed](http://i.imgur.com/Ordl)
+![Related Feed](http://i.imgur.com/2hM25Ps.png)
 
 ## New Post
 ![New Post](http://i.imgur.com/P1Xga.png)
