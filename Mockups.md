@@ -10,4 +10,4 @@
 ![Related Feed](http://i.imgur.com/2hM25Ps.png)
 
 ## New Post
-![New Post](http://i.imgur.com/P1Xga.png)
+![New Post](http://i.imgur.com/882O5q8.png)
