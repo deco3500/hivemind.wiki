@@ -4,3 +4,10 @@
 # Newsfeeds
 ## Hot Stories
 ![Hot Stories](http://i.imgur.com/DjGBbD9.png)
+
+# Connections
+## Related Feed
+![Related Feed](http://imgur.com/a/OrdlL.png)
+
+## New Post
+![New Post](http://imgur.com/a/P1Xga.png)
