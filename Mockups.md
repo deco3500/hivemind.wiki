@@ -10,4 +10,4 @@
 ![Related Feed](http://i.imgur.com/OrdlL.png)
 
 ## New Post
-![New Post](http://imgur.com/a/P1Xga.png)
+![New Post](http://i.imgur.com/P1Xga.png)
