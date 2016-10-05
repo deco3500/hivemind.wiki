@@ -1,3 +1,3 @@
 Implementation of base-line framework HTML + CSS
 
-![](http://imgur.com/a/9vjdH)
+[Imgur](http://i.imgur.com/nrWnh09.jpg)
