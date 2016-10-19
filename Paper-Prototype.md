@@ -1,0 +1,1 @@
+The paper prototype is an extension from the framework testing, in which the paper prototype allows for the testing of major functionalities and navigation through the application. It was designed to be applicable to display multiple solution options for issues outlined in the initial design and testing stage.
