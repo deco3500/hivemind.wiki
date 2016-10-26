@@ -25,3 +25,6 @@ The Week 12 Standup meeting covered elements of the project such as;
 * Actually implement the prototype in Marvel
 * Finish Promo material
 * Write up the rest of the documentation
+
+# Week 13 Prototype Presentation
+For the prototype presentation in Week 13, we have had made most of our protoype within Marvel and also have the promotional material mostly complete.
