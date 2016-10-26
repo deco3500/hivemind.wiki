@@ -16,4 +16,12 @@ The week 10 standup didn't have too much to offer as we were battling due dates 
 
 # Week 12 Stand Up Meeting
 
-##  To do before next stand up: 
+The Week 12 Standup meeting covered elements of the project such as;
+* How and why we were merging the website to Marvel for prototyping
+* The team work aspects and how we'd been communicating
+* What we were yet to implement for the prototype
+
+##  To do before the prototype due date:
+* Actually implement the prototype in Marvel
+* Finish Promo material
+* Write up the rest of the documentation
