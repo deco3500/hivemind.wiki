@@ -45,3 +45,6 @@ The large majority of users have a decent grasp on the concept and how the appli
 
 **Do you think the Hivemind concept interacts on a social level?**
 The testers were probably split when it comes to thinking that the points system counts as user sociability.
+
+![](https://67.media.tumblr.com/f87844b35144bee67e68237f91abe805/tumblr_ofuv2clglt1sdbbmao1_540.jpg)
+![](https://66.media.tumblr.com/0a82621a4a705210354db75035028e0d/tumblr_ofuv2clglt1sdbbmao2_540.jpg)
