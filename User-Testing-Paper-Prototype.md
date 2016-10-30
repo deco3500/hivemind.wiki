@@ -2,7 +2,7 @@
 User Testing in the form of Paper Prototype has been Completed, with a total of 5 user tested.
 They were designed to look identical to the Mockups ( See wiki/Mockups ).
 
-# Process
+# Procedure
 The process involved in the Paper Prototype testing was a series of tests and a small walkthrough of how the Application is intended to work. This is followed by a small period where they can explore the Paper Prototype and finally they are asked to fill out a survey.
 
 The Survey was made using Google Forms and consists of 9 questions varying from Multiple Choice to Long Answer.
